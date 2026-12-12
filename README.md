@@ -9,7 +9,8 @@ round, and you can restart.
 
 ## Status
 
-Work in progress, built one lesson at a time:
+Work in progress, built one lesson at a time. The lessons are in
+[docs/lessons](docs/lessons/README.md), so you can follow along and build it yourself.
 
 - [x] 1.1 Editor and first scene
 - [x] 1.2 Player movement (`CharacterBody2D`, Input Map, `move_and_slide`)
@@ -51,9 +52,10 @@ Replace `godot` with the path to your Godot executable. On Windows, use
 ## Project layout
 
 ```
-assets/    sprites, tileset, font and music
-scenes/    .tscn scenes (main.tscn is the main scene)
-scripts/   typed GDScript files
+assets/        sprites, tileset, font and music
+docs/lessons/  step-by-step lessons
+scenes/        .tscn scenes (main.tscn is the main scene)
+scripts/       typed GDScript files
 ```
 
 ## Conventions
