@@ -14,7 +14,7 @@ Work in progress, built one lesson at a time. The lessons are in
 
 - [x] 1.1 Editor and first scene
 - [x] 1.2 Player movement (`CharacterBody2D`, Input Map, `move_and_slide`)
-- [ ] 1.3 Reusable Loot scene (`Area2D`, `body_entered`, groups)
+- [x] 1.3 Reusable Loot scene (`Area2D`, `body_entered`, groups)
 - [ ] 1.4 Guards on `Path2D`/`PathFollow2D`, collision layers and masks
 - [ ] 1.5 HUD, `Timer`, win/lose screen, restart
 - [ ] 1.6 Tuning and juice with Tweens

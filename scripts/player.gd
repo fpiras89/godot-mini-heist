@@ -10,11 +10,14 @@ func _physics_process(_delta: float) -> void:
 		current_speed *= sprint_multiplier
 	velocity = direction * current_speed
 	if direction.x > 0.0:
-		rotation = deg_to_rad(90)
+		$AnimatedSprite2D.play("go-right")
 	if direction.x < 0.0:
-		rotation = deg_to_rad(-90)
+		$AnimatedSprite2D.play("go-left")
 	if direction.y > 0.0:
-		rotation = deg_to_rad(-180)
+		$AnimatedSprite2D.play("go-down")
 	if direction.y < 0.0:
-		rotation = deg_to_rad(0)
+		$AnimatedSprite2D.play("go-up")
+	if velocity.is_zero_approx():
+		$AnimatedSprite2D.stop()
+	
 	move_and_slide()

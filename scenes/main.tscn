@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://dn8n6uy7tqrrd"]
 
+[ext_resource type="Script" uid="uid://bqmf11dm1hixn" path="res://scripts/main.gd" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://dmn4dh8b5crcj" path="res://scenes/player.tscn" id="1_stwh0"]
+[ext_resource type="PackedScene" uid="uid://dp2miiajqr2cg" path="res://scenes/loot.tscn" id="3_sugp2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m2g58"]
 size = Vector2(1279, 11)
@@ -12,8 +14,10 @@ size = Vector2(18, 703.5)
 size = Vector2(22, 699)
 
 [node name="Main" type="Node2D" unique_id=979840447]
+script = ExtResource("1_0wfyh")
 
-[node name="Player" parent="." unique_id=1930940244 instance=ExtResource("1_stwh0")]
+[node name="Player" parent="." unique_id=1930940244 groups=["player"] instance=ExtResource("1_stwh0")]
+z_index = 1
 position = Vector2(589, 369)
 
 [node name="Walls" type="StaticBody2D" parent="." unique_id=2073309695]
@@ -30,5 +34,21 @@ shape = SubResource("RectangleShape2D_sq8v1")
 [node name="RightWall" type="CollisionShape2D" parent="Walls" unique_id=523478734]
 position = Vector2(1209, 264)
 shape = SubResource("RectangleShape2D_8ykry")
+
+[node name="Loot" parent="." unique_id=2080263652 instance=ExtResource("3_sugp2")]
+position = Vector2(527, 57)
+
+[node name="Loot2" parent="." unique_id=2019320407 instance=ExtResource("3_sugp2")]
+position = Vector2(208, 170)
+
+[node name="Loot3" parent="." unique_id=841173046 instance=ExtResource("3_sugp2")]
+position = Vector2(749, 420)
+
+[node name="Loot4" parent="." unique_id=1882049459 instance=ExtResource("3_sugp2")]
+position = Vector2(377, 450)
+value = 2
+
+[node name="Loot5" parent="." unique_id=460635572 instance=ExtResource("3_sugp2")]
+position = Vector2(740, 176)
 
 [editable path="Player"]

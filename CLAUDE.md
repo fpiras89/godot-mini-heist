@@ -7,9 +7,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **MiniHeist** is a learning project: Milestone 1 ("Arcade warm-up") of a Godot learning path. The path is kept in a Claude Docs doc, "Game dev progress notes", on the **Learning path** tab:
 https://claude.ai/artifact/Um6KoaGWMDfKRP9raMCSJw#1b26717b-0c17
 
-**Current lesson: 1.1** (update this line as the user moves to the next lesson).
+**Current lesson: 1.3** (update this line as the user moves to the next lesson).
 
 Read it with the Claude Docs connector (`read`, ref `{"object":"project","id":"e0cec037-9468-4d7a-aeab-c47ed0f7df6c"}`), not a web fetch. It holds the lesson plan, the step-by-step text for each lesson, and the expected scene trees and scripts. Check which lesson the user is on before adding features: lessons introduce concepts in order, and the code should not run ahead of them (for example, no autoloads/globals before lesson 4.4, no node-based state machines before an enum + `match` version).
+
+`docs/lessons/` is a public copy of the Milestone 1 lessons for readers of the GitHub repo: one Markdown file per lesson, plus `companion-videos.md` and `roadmap.md`. The doc stays the source and keeps the user's personal progress (ticked checklists, session log). The repo copy has unticked checklists, no personal notes, and Mermaid diagrams in place of the doc's embedded widgets. When a lesson changes in the doc, update the matching file in `docs/lessons/`.
+
+Reference project: https://github.com/Brackeys/first-game-in-godot, the finished game from the Brackeys beginner video (Godot 4.2, Forward+, untyped GDScript, public domain). It is a platformer built from the same pieces (an Area2D coin, a killzone, a player, a game manager), so it is a useful working example. Translate what you take from it to this project's conventions: typed GDScript, the Compatibility renderer, top-down movement with no gravity, and "signal up" rather than the coin calling the game manager.
 
 Game: a top-down 2D thief moves with WASD, collects 5 loot items, avoids guards on fixed patrol paths, and reaches the exit before a timer runs out. Lose by touching a guard, then restart.
 

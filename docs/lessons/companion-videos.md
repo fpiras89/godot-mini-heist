@@ -104,6 +104,8 @@ Nemico (CharacterBody2D) + nemico.gd
 
 [How to make a Video Game - Godot Beginner Tutorial](https://www.youtube.com/watch?v=LOhfqjmasi0) by Brackeys (1 h 17 min) builds a pixel-art platformer: a knight, coins, moving platforms, a slime enemy, a score, music and a Windows export. It covers nearly all of milestone 1 in one sitting, so watch each chapter next to the lesson in the table. Two things to translate as you go: the video uses Godot 4.2.1 with the Forward+ renderer (keep Compatibility), and its GDScript is untyped (add the types, as in the lesson scripts).
 
+**Finished project:** [Brackeys/first-game-in-godot](https://github.com/Brackeys/first-game-in-godot) on GitHub has the complete project from the video (Godot 4.2, public domain). Compare your scenes with `coin.tscn`, `killzone.tscn`, `player.tscn` and `game_manager.gd` when a step is unclear. Its scripts are untyped and it uses the Forward+ renderer, so translate as you go.
+
 | Time | In the video | Where it fits | Watch out |
 | --- | --- | --- | --- |
 | [5:00](https://www.youtube.com/watch?v=LOhfqjmasi0&t=300) | Folders `assets`, `scenes`, `scripts` in the FileSystem dock; drag a whole asset folder in from Explorer | 1.1 | Godot writes a `.import` file next to each asset. Commit both; `.godot/` stays ignored |

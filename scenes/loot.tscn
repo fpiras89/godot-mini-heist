@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dp2miiajqr2cg"]
+
+[ext_resource type="Script" uid="uid://b04i6qhbslebr" path="res://scripts/loot.gd" id="1_o0pg5"]
+[ext_resource type="Texture2D" uid="uid://burdoeqhrqoda" path="res://icon.svg" id="1_xofgn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xofgn"]
+radius = 16.0
+
+[node name="Loot" type="Area2D" unique_id=2080263652 groups=["loot"]]
+script = ExtResource("1_o0pg5")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=531411792]
+modulate = Color(1, 0.84313726, 0, 1)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_xofgn")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1756823950]
+shape = SubResource("CircleShape2D_xofgn")
